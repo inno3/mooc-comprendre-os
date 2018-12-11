@@ -1,3 +1,9 @@
+---
+title: Comprendre l'Open Source
+license: Creative Commons CC By-SA 4.0
+author: Benjamin Jean
+date: 2018
+---
 Comprendre l'Open Source
 ========================
 ![Début](images/mooc-comprendreopensource%20-%20001.jpg)
