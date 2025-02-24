@@ -30,15 +30,15 @@ Pour finir, il donne régulièrement des formations sur toutes ces thématiques 
 
 ### Structure du Git
 
-La retranscription (moocbook.md) ainsi que les images de la présentation sont également mises à disposition de toutes et tous (Dossier "images")
+La retranscription (MOOCBOOK.md) ainsi que les images de la présentation sont également mises à disposition de toutes et tous (Dossier "images")
 
 
 ## Licence du contenu
 
-Dans l’esprit même de l’Open Source, et, car nous appliquons les principes que nous promouvons, ce MOOC est mis à disposition sous une licence CC-by-SA 4.0, notion sur laquelle nous reviendrons, afin que chacun puisse réutiliser le contenu, se le réapproprier, et éventuellement l'améliorer pour l'insérer dans de nouvelles ressources.
+Dans l’esprit même de l’Open Source, et, car nous appliquons les principes que nous promouvons, ce MOOC est mis à disposition sous une licence CC-by-SA 4.0 (Fichier "LICENCE")
 
 
 Ressources :
 * [Option Libre, du bon usage des licences libres, Framasoft, coll. « Framabook », Paris, 2011, 307 pages, librement téléchargeable ; version papier : 20 euros.](https://framabook.org/optionlibre-dubonusagedeslicenceslibres/)
 * [Licence Creative Commons 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
-* Voir les ressources sur le site d'[inno3](https://inno3.fr/ressources) [Framagit](https://framagit.org/inno3/)
+* Voir les ressources sur le site d'[inno3](https://inno3.fr/ressources)
