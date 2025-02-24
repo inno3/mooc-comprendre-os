@@ -9,8 +9,6 @@ Le mouvement Open Source est aujourd’hui omniprésent. Il s’invite progressi
 
 En effet, tout le monde cherche à trouver la meilleure façon de tirer profit de cette dynamique collaborative tout en maintenant certains avantages économiques : c’est dans l’appréciation de l’effort individuel face à celui porté par l’ensemble -- au sens du  collectif -- que le curseur doit être positionné.
 
-![objectifs](images/mooc-comprendreopensource%20-%20004.jpg)
-
 Les objectifs de ce MOOC/guide sont multiples, à l’image de l’Open source, et le plan qui suit essaie d'en représenter toute sa diversité :
 * Nous commencerons ainsi par replacer l’**Open source dans son contexte historique** afin de donner toutes les clefs de compréhension autour de la naissance et de l’évolution de ce modèle.
 * Une identification de ses **caractéristiques** sera ensuite réalisée avant d’exposer l’**encadrement juridique** des **réalités économiques** de l’Open source.
@@ -23,34 +21,24 @@ Ce MOOC sera illustré par des exemples concrets, des chiffres et des témoignag
 
 S’il a vocation à couvrir largement les questions que vous seriez susceptible de vous poser concernant l’Open Source, ce MOOC n’est néanmoins qu’une première approche de la multitude de sujets qui pourront donner lieu, le cas échéant, à d’autres MOOC plus spécifiques.
 
-## Benjamin Jean
-
-![Benjamin](images/mooc-comprendreopensource%20-%20005.jpg)
-
-Ce Mooc est présenté par Benjamin Jean, juriste de formation et spécialisé en propriété intellectuelle. Il s'intéresse plus spécifiquement aux modèles de collaboration et nouveaux usages tels que l’Open Source, l’Open Data et l’Innovation Ouverte. Dans la vie de tous les jours, il cherche à rendre possible, juridiquement et économiquement, une pleine collaboration entre une diversité d’acteurs de sorte que le potentiel de l'Open Source, accru par le numérique, puisse pleinement se déployer.
-
-Dans ce cadre, Benjamin Jean a créé fin 2011 le cabinet [Inno³](http://inno3.fr) afin d’accompagner les acteurs, grands et petits, publics et privés, dans leurs stratégies d’ouverture. Enfin, très impliqué dans les enjeux industriels associés à l’adoption de l’Open Source en tant que cofondateur de l’[European Open Source & Free Software Law Event](http://eolevent.eu) (EOLE) depuis 2008, il a également co-présidé l’Open Source Summit (OSS) en 2016.
-
-Il est, parallèlement, très engagé dans le tissu associatif qui entoure le logiciel libre, au travers notamment de [Framasoft](http://framasoft.org) et [Veni Vidi Libri](http://vvlibri.org). Cet engagement dépasse d'ailleurs le domaine du logiciel libre avec des projets tels qu’[« Open Law, Le Droit Ouvert »](http://openlaw.fr), association dont il possède la présidence et qui applique les principes de l'innovation Ouverte au monde du droit pour amener tous ses acteurs, publics et privés, à collaborer à grand renfort de logiciels libres, Open Source et Open Data.
-
-## Bibliographie
-
-![ressources](images/mooc-comprendreopensource%20-%20006.jpg)
+### Bibliographie
 
 Dans cette optique, il a rédigé l’ouvrage “Option Libre” (édité par Framabook), qui vise à vulgariser les questions liées aux licences libres. En parallèle, il se trouve être également l’auteur de nombreux articles et guides touchant aux aspects juridiques et managériaux de l’Open Source, de l’Open Data, de l’Open Hardware ou plus largement de l’Innovation Ouverte. Toutes ces ressources sont disponibles sous licences libres et ouvertes, et régulièrement présentées dans le cadre des inno’vents, événements récurrents qui réunissent tous les deux mois les experts d’une thématique touchant aux modèles ouverts.
 
 Pour finir, il donne régulièrement des formations sur toutes ces thématiques et enseigne la propriété intellectuelle auprès de juristes, ingénieurs & élèves de grandes écoles.
 
+
+### Structure du Git
+
+La retranscription (moocbook.md) ainsi que les images de la présentation sont également mises à disposition de toutes et tous (Dossier "images")
+
+
 ## Licence du contenu
 
-![creativecommons](images/mooc-comprendreopensource%20-%20007.jpg)
+Dans l’esprit même de l’Open Source, et, car nous appliquons les principes que nous promouvons, ce MOOC est mis à disposition sous une licence CC-by-SA 4.0, notion sur laquelle nous reviendrons, afin que chacun puisse réutiliser le contenu, se le réapproprier, et éventuellement l'améliorer pour l'insérer dans de nouvelles ressources.
 
-Dans l’esprit même de l’Open Source, et, car nous appliquons les principes que nous promouvons, ce MOOC est mis à disposition sous une licence Creative Commons, notion sur laquelle nous reviendrons, afin que chacun puisse réutiliser le contenu, se le réapproprier, et éventuellement l'améliorer pour l'insérer dans de nouvelles ressources.
-
-La retranscription ainsi que les images de la présentation sont également mises à disposition de toutes et tous sur [Framagit](https://framagit.org/inno3/mooc-comprendre-OS).
 
 Ressources :
-* [Framagit](https://framagit.org/inno3/mooc-comprendre-OS)
 * [Option Libre, du bon usage des licences libres, Framasoft, coll. « Framabook », Paris, 2011, 307 pages, librement téléchargeable ; version papier : 20 euros.](https://framabook.org/optionlibre-dubonusagedeslicenceslibres/)
 * [Licence Creative Commons 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 * Voir les ressources sur le site d'[inno3](https://inno3.fr/ressources) [Framagit](https://framagit.org/inno3/)
